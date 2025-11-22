@@ -1,2 +1,2 @@
-# chatbot-project
-You're welcome to get AI demo
+# whatsapp_bot
+You're welcome to get whatsapp bot
